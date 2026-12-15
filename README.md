@@ -15,6 +15,8 @@ O fluxo nas instruções do seu agente fica assim:
 
 Assim as instruções de mentoria são a última coisa que o agente lê, e ficam mais fortes. Pra ele cobrar consistência entre sessões, mantenha também o registro da jornada: se o agente tiver acesso a arquivos, use o `JORNADA.md`; se não tiver, cole o resumo dele no início de cada conversa.
 
+E quando você pedir uma **mock interview**, ele vira o entrevistador: uma pergunta por vez, em inglês, de um banco com as perguntas que mais caem em entrevista gringa — abertura e carreira (recruiter screen), técnicas de backend, system design e comportamentais — incluindo as que mais travam quem vem de pagamentos, tipo idempotência e race condition. Sem resposta pronta nem dica antes de você tentar: feedback curto depois de cada resposta, placar e gaps no fim, e a pergunta em que você travou volta na próxima sessão.
+
 ## Como configurar
 
 1. Abra as instruções do seu agente: instruções do projeto, system prompt ou custom instructions — funciona no Claude, no ChatGPT ou em outro agente.

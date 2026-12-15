@@ -36,6 +36,8 @@
 - Enviadas: 0 | Respostas: 0 | Entrevistas: 0
 - Contatos de networking feitos: 0
 - Última candidatura (empresa, cargo, data):
+- Mock interviews feitas: 0 | Último placar por categoria:
+- Pergunta em que travou (repetir na próxima sessão):
 
 ## Cobrança
 
