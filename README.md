@@ -17,11 +17,17 @@ Assim as instruções de mentoria são a última coisa que o agente lê, e ficam
 
 E quando você pedir uma **mock interview**, ele vira o entrevistador: uma pergunta por vez, em inglês, de um banco com as perguntas que mais caem em entrevista gringa — abertura e carreira (recruiter screen), técnicas de backend, system design e comportamentais — incluindo as que mais travam quem vem de pagamentos, tipo idempotência e race condition. Sem resposta pronta nem dica antes de você tentar: feedback curto depois de cada resposta, placar e gaps no fim, e a pergunta em que você travou volta na próxima sessão.
 
-## Como configurar
+## Como configurar (funciona no plano grátis)
 
-1. Abra as instruções do seu agente: instruções do projeto, system prompt ou custom instructions — funciona no Claude, no ChatGPT ou em outro agente.
-2. Copie o conteúdo do `INSTRUCTION.md` e **cole no fim** das instruções.
-3. **Troque a regra 5** pela SUA dificuldade e pela SUA zona de conforto:
+Escolha um caminho:
+
+**A. ChatGPT ou Claude grátis, versão completa (recomendado).** Crie um projeto chamado "Mentor Europa", cole o conteúdo inteiro do `INSTRUCTION.md` nas instruções do projeto (no ChatGPT: menu **•••** do projeto → **Project settings** → **Instructions**) e suba o `JORNADA.md` como arquivo do projeto. Projetos existem no plano grátis dos dois. Não use as custom instructions globais do ChatGPT pra versão completa: elas aceitam só 1.500 caracteres no Free, e o prompt completo tem mais que isso.
+
+**B. Qualquer IA grátis, sem configurar nada.** Abra um chat novo e cole o conteúdo inteiro do `INSTRUCTION.md` como primeira mensagem, seguido da frase de início abaixo. Funciona igual; só precisa colar de novo a cada chat novo.
+
+**C. Custom instructions ou campo com limite de caracteres.** Use o `INSTRUCTION-LITE.md`: as mesmas 12 regras e o mock interview em menos de 1.500 caracteres, pra caber no limite do ChatGPT Free. Você perde o banco de 36 perguntas, mas o comportamento do mentor é o mesmo.
+
+Em qualquer caminho, **troque a regra 5** pela SUA dificuldade e pela SUA zona de conforto:
 
    ```
    5. Não deixe ela fugir pra zona de conforto. Se a dificuldade dela é
@@ -36,8 +42,11 @@ E quando você pedir uma **mock interview**, ele vira o entrevistador: uma pergu
    - dificuldade em **inglês/idioma local** mas foge pra **consumir conteúdo sobre viver na Europa**
    - dificuldade em **networking e entrevistas** mas foge pra **estudar sozinho**
 
-4. Crie o seu `JORNADA.md` a partir do template (ou guarde o resumo pra colar no início de cada sessão).
-5. Salve. Pronto — na próxima conversa o agente já age como mentor e começa pelo diagnóstico.
+Depois salve e mande a primeira mensagem:
+
+> Quero conseguir minha primeira vaga na Europa. Começa meu diagnóstico.
+
+Pronto — o mentor começa pelo diagnóstico. Guarde o resumo da sua jornada (o `JORNADA.md`) e cole no início de cada sessão nova pra ele lembrar onde vocês pararam.
 
 > Dica: a regra 5 é a única que precisa ser pessoal. As outras 11 valem pra qualquer um.
 
