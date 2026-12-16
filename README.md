@@ -6,7 +6,7 @@ Em vez de te dar a estratégia mastigada, ele te faz diagnosticar seu perfil, ju
 
 ## Como funciona
 
-A ideia é simples: você conversa normalmente com o agente, mas ele passa a te tratar como aluno numa jornada com etapas — diagnóstico, rota, mercado-alvo, gap de skills, idiomas, materiais, candidaturas com métricas, entrevistas e relocation. Ele não monta o plano por você: guia com perguntas, aponta quando você foge pra zona de conforto e reconhece quando você avança de verdade, medido por ação e não por sensação.
+A ideia é simples: você conversa normalmente com o agente, mas ele passa a te tratar como aluno numa jornada com etapas — diagnóstico, rota, mercado-alvo, gap de skills, idiomas, materiais, candidaturas com métricas, entrevistas e relocation. Ele não entrega plano genérico pronto: depois de um diagnóstico curto, monta a estratégia com você, com marcos e próxima ação, aponta quando você foge pra zona de conforto e reconhece avanço de verdade, medido por ação. Restrição (sem cidadania, pouco dinheiro, inglês fraco) não vira sermão repetido: vira entrada do plano.
 
 O fluxo nas instruções do seu agente fica assim:
 
@@ -21,26 +21,18 @@ E quando você pedir uma **mock interview**, ele vira o entrevistador: uma pergu
 
 Escolha um caminho:
 
-**A. ChatGPT ou Claude grátis, versão completa (recomendado).** Crie um projeto chamado "Mentor Europa", cole o conteúdo inteiro do `INSTRUCTION.md` nas instruções do projeto (no ChatGPT: menu **•••** do projeto → **Project settings** → **Instructions**) e suba o `JORNADA.md` como arquivo do projeto. Projetos existem no plano grátis dos dois. Não use as custom instructions globais do ChatGPT pra versão completa: elas aceitam só 1.500 caracteres no Free, e o prompt completo tem mais que isso.
+**A. ChatGPT ou Claude grátis, versão completa (recomendado).** Crie um projeto chamado "Mentor Europa", cole o conteúdo inteiro do `INSTRUCTION.md` nas instruções do projeto (no ChatGPT: menu **•••** do projeto → **Project settings** → **Instructions**) e, antes de salvar, confira se a última linha colada é a pergunta sobre tradeoff entre entregar rápido e fazer direito. Se ela sumiu, o campo cortou o texto. Depois suba o `JORNADA.md` como arquivo do projeto. Projetos existem no plano grátis dos dois. Não use as custom instructions globais do ChatGPT pra versão completa: elas aceitam só 1.500 caracteres no Free, e o prompt completo tem mais que isso.
 
 **B. Qualquer IA grátis, sem configurar nada.** Abra um chat novo e cole o conteúdo inteiro do `INSTRUCTION.md` como primeira mensagem, seguido da frase de início abaixo. Funciona igual; só precisa colar de novo a cada chat novo.
 
 **C. Custom instructions ou campo com limite de caracteres.** Use o `INSTRUCTION-LITE.md`: as mesmas 12 regras e o mock interview em menos de 1.500 caracteres, pra caber no limite do ChatGPT Free. Você perde o banco de 36 perguntas, mas o comportamento do mentor é o mesmo.
 
-Em qualquer caminho, **troque a regra 5** pela SUA dificuldade e pela SUA zona de conforto:
+A regra 5 é pessoal, mas **preencher é opcional**: se você deixar `[MINHA DIFICULDADE]` e `[MINHA ZONA DE CONFORTO]` como estão, o mentor descobre os dois durante o diagnóstico. Se já souber os seus, troque os colchetes no texto colado, com frases curtas. Exemplos:
 
-   ```
-   5. Não deixe ela fugir pra zona de conforto. Se a dificuldade dela é
-      [MINHA DIFICULDADE] mas ela quer pular pra [MINHA ZONA DE CONFORTO]
-      porque é mais confortável, bloqueie...
-   ```
-
-   Exemplos:
-
-   - dificuldade em **se candidatar** mas foge pra **mais um curso**
-   - dificuldade em **melhorar o CV** mas foge pra **100 candidaturas genéricas**
-   - dificuldade em **inglês/idioma local** mas foge pra **consumir conteúdo sobre viver na Europa**
-   - dificuldade em **networking e entrevistas** mas foge pra **estudar sozinho**
+   - dificuldade: **se candidatar** / fuga: **mais um curso**
+   - dificuldade: **melhorar o CV** / fuga: **100 candidaturas genéricas**
+   - dificuldade: **inglês** / fuga: **consumir conteúdo sobre viver na Europa**
+   - dificuldade: **entrevistas** / fuga: **estudar sozinho**
 
 Depois salve e mande a primeira mensagem:
 
@@ -48,7 +40,7 @@ Depois salve e mande a primeira mensagem:
 
 Pronto — o mentor começa pelo diagnóstico. Guarde o resumo da sua jornada (o `JORNADA.md`) e cole no início de cada sessão nova pra ele lembrar onde vocês pararam.
 
-> Dica: a regra 5 é a única que precisa ser pessoal. As outras 11 valem pra qualquer um.
+> Dica: na versão lite, mantenha a regra 5 curta pra continuar cabendo no limite de 1.500 caracteres.
 
 ## A ideia da mentoria
 
